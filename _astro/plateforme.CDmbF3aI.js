@@ -1,0 +1,1 @@
+const a=document.documentElement.dataset.appli==="oui"||!!window.Capacitor?.isNativePlatform?.(),o=!!window.Capacitor?.isNativePlatform?.(),e=window.Capacitor?.getPlatform?.()??"web",i=a?"https://survivia.app":"",s=t=>a&&t.endsWith("/")?t+"index.html":t;export{i as B,o as a,a as e,s as l,e as p};

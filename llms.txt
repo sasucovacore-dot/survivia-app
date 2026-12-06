@@ -1,0 +1,122 @@
+# Survivia
+
+> Survivia est un guide de survie gratuit, en français, consultable hors ligne (site et application installable) : que faire avant, pendant et après chaque situation de crise, les gestes de premiers secours, la préparation du foyer, tenir dans la durée sans aide, et les savoirs de base. Chaque fiche est rédigée à partir de sources officielles, citées en bas de page.
+
+Éditeur : COVACORE (Montpellier, France). Contact : contact@survivia.app. Les informations ne remplacent ni les secours (112) ni un professionnel.
+Pour citer une fiche, utilisez son adresse complète sur https://survivia.app.
+
+## Situations
+
+- [Situations](https://survivia.app/sit/): Inondation, incendie, tempête, agression, panne géante, guerre : que faire avant, pendant et après chaque situation de crise. Fiches claires et sourcées. (164 fiches)
+  - [Météo et risques naturels](https://survivia.app/sit/meteo/): Tremblement de terre, inondation, tempête, canicule, orage, grand froid, volcan, tsunami : les bons gestes face aux risques naturels.
+  - [Urgences à la maison](https://survivia.app/sit/maison/): Incendie, fuite de gaz, monoxyde de carbone, électrisation, dégât des eaux, chute : que faire face aux urgences à la maison.
+  - [Coupures et manque de ressources](https://survivia.app/sit/coupures/): Coupure d'électricité, d'eau, de chauffage ou de réseau, pénurie de carburant ou de nourriture : comment tenir quand plus rien ne marche.
+  - [Route et transports](https://survivia.app/sit/transport/): Accident de la route, voiture bloquée, montée des eaux, incendie en tunnel, naufrage, crash : les réflexes en voiture et en transport.
+  - [Nature, montagne et littoral](https://survivia.app/sit/nature/): Perdu en randonnée, coincé par la marée, noyade, hypothermie, champignons toxiques : rester en sécurité en nature et sur le littoral.
+  - [Attaques d'animaux](https://survivia.app/sit/animaux/): Chien agressif, serpent, frelons, méduse, sanglier : comment éviter une attaque d'animal et que faire si elle arrive.
+  - [Menaces et sécurité personnelle](https://survivia.app/sit/menaces/): Agression, harcèlement, cambriolage, attentat, enlèvement : se protéger, demander de l'aide en silence et réagir face à une menace.
+  - [Crises collectives](https://survivia.app/sit/crises/): Guerre, pandémie, accident nucléaire ou chimique, cyberattaque, émeutes : comprendre les crises collectives et protéger les siens.
+  - [Évacuation et isolement](https://survivia.app/sit/evacuation/): Évacuer son logement ou se confiner : quand partir, quoi emporter, où aller, et comment tenir si l'on est isolé.
+  - [Après la crise](https://survivia.app/sit/apres/): Après une catastrophe : rentrer chez soi en sécurité, déclarer un sinistre, remplacer ses papiers et aider les enfants choqués.
+  - [Et pour sourire…](https://survivia.app/sit/fun/): Zombies, invasion extraterrestre… des scénarios pour sourire, qui rappellent les vrais bons réflexes de survie.
+
+## Premiers secours
+
+- [Premiers secours](https://survivia.app/sec/): Les gestes de premiers secours expliqués simplement : de l'alerte au massage cardiaque, jusqu'aux soins quand aucun médecin ne peut venir. (39 fiches)
+  - [Niveau 1 — Gestes de base](https://survivia.app/sec/n1/): Gestes de premiers secours de base : alerter, mettre en sécurité, massage cardiaque, défibrillateur, hémorragie, étouffement, brûlure.
+  - [Niveau 2 — Soins avancés](https://survivia.app/sec/n2/): Soins de secours avancés : garrot, fractures et attelles, plaies profondes, brûlures graves, coup de chaleur, quand les secours tardent.
+  - [Niveau 3 — Sans médecin](https://survivia.app/sec/n3/): Quand aucun médecin ni hôpital n'est joignable : sutures, luxations, infections, déshydratation. Les gestes de dernier recours.
+
+## Se préparer
+
+- [Se préparer](https://survivia.app/pre/): Se préparer aux crises sans paniquer : kit d'urgence selon son foyer, plan familial, logement sûr, alertes officielles et bons réflexes. (45 fiches)
+  - [Les bons réflexes](https://survivia.app/pre/reflexes/): Les bons réflexes avant toute crise : la méthode STOP, la règle des 3 priorités de survie et la préparation mentale.
+  - [Kit d'urgence](https://survivia.app/pre/kit/): Composer son kit d'urgence selon son foyer : liste pour 72 heures, 2 semaines ou 1 mois, quantités d'eau et de nourriture.
+  - [Plan familial](https://survivia.app/pre/plan/): Préparer son plan familial de mise en sûreté : qui fait quoi, où se retrouver, comment se joindre quand le réseau tombe.
+  - [Mon logement prêt](https://survivia.app/pre/logement/): Préparer son logement aux risques : couper l'eau, le gaz et l'électricité, sécuriser, stocker, savoir où s'abriter.
+  - [Comprendre les alertes](https://survivia.app/pre/alerte/): Comprendre les alertes : sirènes, FR-Alert, vigilances Météo-France, consignes des autorités et bonnes sources d'information.
+  - [Personnes âgées, handicap, aidants](https://survivia.app/pre/fragiles/): Protéger les personnes âgées, handicapées ou malades en cas de crise : préparation, aidants, médicaments, évacuation.
+
+## Tenir dans la durée
+
+- [Tenir dans la durée](https://survivia.app/aut/): Tenir plusieurs jours ou semaines sans aide : eau, nourriture, hygiène, soins, chauffage, énergie, moral et organisation à plusieurs. (63 fiches)
+  - [Eau et hygiène](https://survivia.app/aut/eau/): Eau et hygiène sans eau courante : rendre l'eau potable, la stocker, se laver, gérer les toilettes et les déchets.
+  - [Se nourrir](https://survivia.app/aut/alim/): Se nourrir pendant une crise : réserves, cuisson sans électricité, rationnement et repas pour toute la famille.
+  - [Soins dans la durée](https://survivia.app/aut/soins/): Soigner dans la durée sans médecin : fièvre, diarrhée, douleur, plaies, surveiller un blessé pendant plusieurs jours.
+  - [Maladies et personnes fragiles](https://survivia.app/aut/sante/): Maladies chroniques, traitements, femmes enceintes, bébés et personnes fragiles quand l'accès aux soins est coupé.
+  - [Chaleur, lumière, énergie](https://survivia.app/aut/energie/): Se chauffer, s'éclairer et recharger son téléphone sans électricité, en sécurité et sans risque d'intoxication.
+  - [Communiquer et s'informer](https://survivia.app/aut/comm/): Communiquer et s'informer sans réseau : radio, signaux, messages, et repérer les rumeurs pendant une crise.
+  - [Tenir le coup](https://survivia.app/aut/mental/): Tenir le coup moralement pendant une crise : gérer le stress, la peur, le deuil, et soutenir les enfants et les proches.
+  - [S'organiser à plusieurs](https://survivia.app/aut/collectif/): S'organiser à plusieurs : entraide entre voisins, partage des tâches et des ressources, règles de vie commune.
+
+## Savoirs fondamentaux
+
+- [Savoirs fondamentaux](https://survivia.app/sav/): Les savoirs de base qui servent toujours : faire du feu, s'abriter, s'orienter sans GPS, fabriquer, se vêtir et vivre en communauté. (37 fiches)
+  - [Feu et chaleur](https://survivia.app/sav/feu/): Allumer et entretenir un feu en sécurité, avec ou sans allumettes, pour se chauffer, cuisiner et purifier l'eau.
+  - [S'abriter](https://survivia.app/sav/abri/): Construire un abri de fortune, réparer un toit ou une fenêtre, isoler une pièce et se protéger du froid sans chauffage.
+  - [Se repérer et se déplacer](https://survivia.app/sav/repere/): S'orienter sans GPS : boussole, soleil, étoiles, carte, et se déplacer à pied en sécurité sur de longues distances.
+  - [Fabriquer](https://survivia.app/sav/fabriquer/): Fabriquer ce qui manque : savon, désinfectant, bougies, corde, allume-feux et frigo sans électricité.
+  - [Vêtements](https://survivia.app/sav/vetements/): Laver le linge à la main, coudre, repriser, réparer ses chaussures et recycler la laine quand on ne peut plus acheter.
+  - [Vivre en communauté](https://survivia.app/sav/communaute/): Vivre en communauté quand la société fonctionne mal : entraide, décisions communes, conflits et sécurité du groupe.
+  - [Transmettre](https://survivia.app/sav/transmettre/): Transmettre les savoirs : faire l'école aux enfants, garder les connaissances et apprendre ensemble pendant une crise.
+
+## Formations
+
+- [Formations](https://survivia.app/for/): Formations Survivia : parcours guidés avec tests et attestation pour apprendre les gestes qui sauvent et les retenir dans la durée. (17 fiches)
+  - [Parcours Survivia](https://survivia.app/for/parcours/): Parcours Survivia : une série de fiches à suivre, des tests et un examen final pour obtenir son attestation.
+  - [Gestes qui sauvent](https://survivia.app/for/gestes/): Apprendre les gestes qui sauvent pas à pas : massage cardiaque, garrot, position latérale de sécurité, désobstruction.
+  - [Gestes avancés](https://survivia.app/for/avance/): Aller plus loin dans les gestes de secours : formations avancées et entraînement pour réagir sans médecin.
+  - [Se défendre et protéger ses proches](https://survivia.app/for/defense/): Se défendre et protéger ses proches : éviter le danger, désamorcer une agression, réagir et alerter.
+
+## Mes animaux
+
+- [Mes animaux](https://survivia.app/ani/): Protéger ses animaux en cas de crise : préparer leur kit, les évacuer, leur donner les premiers soins et s'en occuper dans la durée. (25 fiches)
+  - [Préparer](https://survivia.app/ani/prep/): Préparer ses animaux aux crises : kit, papiers, identification, transport et solutions de garde en cas d'évacuation.
+  - [Premiers secours pour animaux](https://survivia.app/ani/sec/): Premiers secours pour chiens, chats et autres animaux : plaies, intoxications, coups de chaleur, morsures de vipère.
+  - [Situations](https://survivia.app/ani/sit/): Canicule, orages, animal perdu, inondation, évacuation des chevaux et animaux de ferme : que faire pour ses animaux.
+  - [Dans la durée](https://survivia.app/ani/duree/): S'occuper de ses animaux dans la durée quand le vétérinaire et les magasins ne sont plus accessibles.
+
+## Vivre en autonomie
+
+- [Vivre en autonomie](https://survivia.app/viv/): Vivre en autonomie : trouver de l'eau, cultiver, cueillir les bonnes plantes, élever, conserver et bien manger avec peu. (66 fiches)
+  - [Trouver et produire de l'eau](https://survivia.app/viv/eau/): Trouver et produire de l'eau quand le robinet est à sec : sources, récupération de pluie, filtration et puits.
+  - [Cultiver](https://survivia.app/viv/cult/): Cultiver ses légumes pour se nourrir : potager simple, semences, sol, arrosage et récoltes toute l'année.
+  - [Cueillir](https://survivia.app/viv/cueil/): Cueillir sans se tromper : règles de sécurité, plantes faciles à reconnaître et sosies toxiques à éviter.
+  - [Herbier : plantes à manger](https://survivia.app/viv/herbier/): Herbier Survivia : plantes sauvages comestibles de France avec photos, saison, lieux et sosies dangereux.
+  - [Plantes qui soignent](https://survivia.app/viv/soigner/): Plantes qui soignent : usages simples et prudents des plantes médicinales courantes, avec leurs limites.
+  - [Petit élevage](https://survivia.app/viv/elev/): Petit élevage pour l'autonomie : poules, lapins, chèvres, canards, abeilles et poissons. Les bases pour bien s'en occuper.
+  - [Conserver](https://survivia.app/viv/cons/): Conserver les aliments sans réfrigérateur : séchage, bocaux, lacto-fermentation, salaison, en toute sécurité.
+  - [Manger équilibré avec peu](https://survivia.app/viv/nutri/): Manger équilibré avec peu : besoins en calories, carences à surveiller, insectes comestibles et se nourrir sans chasser.
+  - [Pêcher, piéger, chasser](https://survivia.app/viv/chasse/): Pêcher, piéger, chasser : en dernier recours seulement, après les solutions pour se nourrir sans chasser.
+
+## Réparer et bricoler
+
+- [Réparer et bricoler](https://survivia.app/rep/): Le b.a.-ba de la mécanique, de l'électricité et de la plomberie : ce qu'on peut faire soi-même, ce qu'il ne faut jamais faire seul. (27 fiches)
+  - [Mécanique](https://survivia.app/rep/meca/): Mécanique de base : changer une roue, trouver une panne, entretenir sa voiture ou son vélo, et ce qu'il ne faut pas faire seul.
+  - [Électricité](https://survivia.app/rep/elec/): Électricité de base en sécurité : disjoncteur, fusibles, rallonges, groupe électrogène, panneaux solaires.
+  - [Plomberie](https://survivia.app/rep/plomb/): Plomberie de base : couper l'eau, réparer une fuite, déboucher, protéger les canalisations du gel.
+  - [Outils et réparations de fortune](https://survivia.app/rep/outils/): Les outils indispensables à la maison et les réparations de fortune quand on ne trouve plus de pièces.
+
+## Numérique et IA
+
+- [Numérique et IA](https://survivia.app/num/): Arnaques, fausses informations, cyberattaques, pannes numériques et intelligence artificielle : comprendre et se protéger sans paniquer. (17 fiches)
+  - [Vrai ou faux ?](https://survivia.app/num/vrai/): Vrai ou faux ? Repérer les fausses informations, les rumeurs et les images truquées pendant une crise.
+  - [Arnaques](https://survivia.app/num/arnaques/): Arnaques par SMS, mail ou téléphone, voix clonée, compte piraté : les reconnaître et réagir vite.
+  - [Pannes et cyberattaques](https://survivia.app/num/pannes/): Pannes numériques et cyberattaques : sauvegarder ses données, vivre sans internet, protéger ses comptes.
+  - [Comprendre l'IA](https://survivia.app/num/futur/): Comprendre l'intelligence artificielle sans catastrophisme : les vrais risques, les fausses peurs et comment s'y préparer.
+
+## Outils et pages utiles
+
+- [https://survivia.app/urgence/](https://survivia.app/urgence/): Je suis en danger : appeler les secours, envoyer sa position par SMS, alerter en silence, accès rapide aux bons gestes.
+- [https://survivia.app/numeros/](https://survivia.app/numeros/): Tous les numéros d'urgence en France : 112, 15, 17, 18, 114, 115, 119, 3114 et centres antipoison, à appeler en un geste.
+- [https://survivia.app/ma-commune/](https://survivia.app/ma-commune/): Les risques de ma commune, la mairie, les hôpitaux, les défibrillateurs et les lieux de refuge, consultables hors ligne.
+- [https://survivia.app/kit/](https://survivia.app/kit/): Ma liste de kit d'urgence à cocher selon la taille de mon foyer, avec le nombre de jours d'autonomie et les dates de péremption.
+- [https://survivia.app/plan-familial/](https://survivia.app/plan-familial/): Modèle de plan familial de mise en sûreté à remplir et imprimer : contacts, lieux de rendez-vous, rôles de chacun.
+- [https://survivia.app/fiche-medicale/](https://survivia.app/fiche-medicale/): Fiche médicale d'urgence à remplir pour chaque membre de la famille et chaque animal, à montrer aux secours.
+- [https://survivia.app/classeur/](https://survivia.app/classeur/): Imprimer son classeur d'urgence papier : numéros, fiches médicales, plan familial et fiches réflexes, utiles même sans téléphone.
+- [https://survivia.app/outils/](https://survivia.app/outils/): Outils d'urgence hors ligne : métronome de massage cardiaque, minuteur de garrot, signal SOS, boussole, phrases traduites.
+- [https://survivia.app/herbier/](https://survivia.app/herbier/): Herbier des plantes sauvages comestibles et médicinales, avec photos, saisons, lieux et sosies toxiques à ne pas confondre.
+- [https://survivia.app/regler-mon-telephone/](https://survivia.app/regler-mon-telephone/): Régler son iPhone ou son Android pour l'urgence : appel SOS, fiche médicale, partage de position, pas à pas.
+- [https://survivia.app/a-propos/](https://survivia.app/a-propos/): Qui fait Survivia, d'où viennent les informations, comment les fiches sont relues et pourquoi le guide reste gratuit.
+- [https://survivia.app/mentions-legales/](https://survivia.app/mentions-legales/): Mentions légales de Survivia : éditeur, hébergeur, nature des informations et propriété intellectuelle.
+- [https://survivia.app/confidentialite/](https://survivia.app/confidentialite/): Politique de confidentialité de Survivia : aucune donnée personnelle collectée, tout reste sur votre appareil.
